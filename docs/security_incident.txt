@@ -1,0 +1,2 @@
+In 2023, a security breach was detected involving unauthorized database access.
+Only administrators may view detailed incident reports.
